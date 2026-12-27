@@ -12,5 +12,5 @@ export function cartReducer(state = initialState, action) {
 }
 
 export function cartTotal(state) {
-  return state.items.reduce((sum, i) => sum + i.price, 0);
+  return state.items.reduce((sum, i) => sum + i.price * i.qty, 0);
 }
