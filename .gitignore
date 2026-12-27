@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Local secrets
+.env
+.env.*
+
+# Test and log output
+coverage/
+*.log
